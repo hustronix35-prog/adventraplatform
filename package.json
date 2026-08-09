@@ -1,0 +1,18 @@
+﻿{
+  "name": "adventraplatform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Adventra platform monorepo — consumer web app + admin dashboard",
+  "workspaces": ["apps/*"],
+  "scripts": {
+    "dev": "npm run dev --workspaces --if-present",
+    "dev:web": "npm run dev -w @adventra/web",
+    "dev:dashboard": "npm run dev -w @adventra/dashboard",
+    "build": "npm run build --workspaces --if-present",
+    "build:web": "npm run build -w @adventra/web",
+    "build:dashboard": "npm run build -w @adventra/dashboard",
+    "lint": "npm run lint --workspaces --if-present",
+    "db:generate": "npm run db:generate --workspaces --if-present"
+  },
+  "engines": { "node": ">=20" }
+}
